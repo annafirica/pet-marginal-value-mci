@@ -1,0 +1,49 @@
+# Cost inputs for the v3 decision / break-even analysis (scripts/12_decision_cost.py).
+#
+# Every amount is a CY2026 Medicare hospital outpatient (OPPS) national unadjusted payment.
+# Source actually read: SNMMI "Medicare HOPPS (APC) ... 2026 Final vs Oct 2025" rate chart,
+# revised 24 Nov 2025, which transcribes the CMS CY2026 OPPS final rule. The CMS Addendum B files
+# themselves could not be opened from the analysis environment; verify against CMS before citing
+# (see `verify_against` below). Rows were read twice from the PDF and quoted verbatim in
+# design/COST_SOURCES.md.
+#
+# NOT included (unverified, stated as a limitation): physician professional component (-26),
+# patient cost-sharing, travel/time, downstream care, and non-Medicare prices.
+
+year: 2026
+currency: USD
+setting: Medicare hospital outpatient (OPPS), national unadjusted
+
+source:
+  title: "SNMMI Reimbursement Hospital Educational Material: Medicare HOPPS (APC) 2026 Final vs Oct 2025"
+  revision: "2025-11-24"
+  url: "https://snmmi.org/common/Uploaded%20files/Advocacy/SNMMI_HOPPSOct2025vs2026FR_11.24.2025%206509524791.pdf"
+  accessed: "2026-10-03"
+  verify_against: "CMS OPPS Addendum B, January or July 2026 (https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates)"
+
+components:
+  cpt_78814_pet_ct_limited_area:   {apc: 5594, status: S, amount: 1460.92}
+  cpt_78608_brain_pet_metabolic:   {apc: 5594, status: S, amount: 1460.92}
+  hcpcs_A9586_florbetapir:         {apc: 1664, status: K, amount: 1825.64}
+  hcpcs_Q9982_flutemetamol:        {apc: 9459, status: K, amount: 1944.01}
+  hcpcs_Q9983_florbetaben:         {apc: 9458, status: K, amount: 1584.67}
+  hcpcs_A9552_fdg:                 {status: N, amount: 0.0, note: "packaged into the APC rate"}
+
+# Per-scan cost used in the analysis. Amyloid PET is billed as 78811 or 78814 plus a separately
+# payable tracer code (CMS Transmittal R12364CP, CR 13429, 2023). 78814 (PET/CT) is used here.
+# Base = florbetapir, the tracer used for most ADNI amyloid scans; low/high = the cheapest and
+# most expensive of the three amyloid agents. FDG is packaged, so one value.
+per_scan:
+  amy:
+    base: 3286.56   # 1460.92 + 1825.64 (florbetapir)
+    low:  3045.59   # 1460.92 + 1584.67 (florbetaben)
+    high: 3404.93   # 1460.92 + 1944.01 (flutemetamol)
+  fdg:
+    base: 1460.92   # 78608, FDG packaged
+    low:  1460.92
+    high: 1460.92
+
+# Illustrative, NOT sourced: a multiplier applied to every per-scan cost to show how the break-even
+# value scales if total cost (professional fee, commercial prices) is higher. Reported as a scenario
+# only; the break-even value is linear in cost, so readers can rescale it themselves.
+illustrative_multipliers: [1.5, 2.0]

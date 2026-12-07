@@ -1,0 +1,9 @@
+Python 3.11.15
+pandas 3.0.2 | numpy 2.4.4 | scipy 1.17.1 | matplotlib 3.10.9 | PyYAML 6.0.3 | tabulate 0.10.0
+scikit-survival 0.28.0
+
+scikit-learn: v1 and v2 results (scripts 04-09) were generated with 1.8.0 (29-30 Sep 2026).
+Installing scikit-survival for v3 upgraded scikit-learn to 1.9.1; v3 results (scripts 11-17,
+3 Oct 2026) were generated with 1.9.1. Equivalence check, 3 Oct 2026: the FDG research + PET model
+was fitted on 2 CV repeats x 5 folds under both versions with identical seeds; selected penalties were
+identical and the maximum absolute difference in predicted risk was 0.0. requirements.txt pins 1.9.1.

@@ -1,0 +1,15 @@
+step,subjects,note
+ADNI participants with >=1 coded diagnosis visit,3685,
+with >=1 MCI visit (candidate index visits),1756,6649 candidate visits
++ demographics complete,1754,
++ all 5 cognitive measures within +/-180 d,1444,
++ FreeSurfer 7 MRI within +/-180 d,1345,
+"+ amyloid PET (Centiloid, QC pass) within +/-180 d",808,
+  (alternative) + FDG PET within +/-180 d,898,
++ BOTH PET tracers = common sample for A/B/C/C',612,
+- already demented at the prediction origin,608,
++ resolvable 24-month outcome  =  ANALYSIS SET,507,censored and excluded: 101
+   of which converters,73,
+   of which non-converters,434,
+Set D subsample (CSF + APOE present),417,converters: 64
+   of analysis set: amyloid disclosed before the window closed,0,excluded in pre-registered sensitivity analysis

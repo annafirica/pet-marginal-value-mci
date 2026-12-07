@@ -1,0 +1,11 @@
+step,subjects,note
+OASIS-3 participants with a CDR visit,1377,8625 visits
+with an MCI-equivalent visit (CDR global = 0.5) and MMSE+CDR-SB,504,1319 candidate visits
++ demographics,502,
++ FAQ and Logical Memory II within +/-730 d,315,
++ FreeSurfer MRI (QC passed) within +/-730 d,248,
++ amyloid PET Centiloid within +/-730 d,132,
+- already at CDR >= 1 by the prediction origin,119,
++ resolvable 24-month outcome  =  OASIS-3 CHECK SET,101,censored and excluded: 18
+   converters,15,
+   non-converters,86,

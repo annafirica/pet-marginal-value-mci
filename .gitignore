@@ -1,0 +1,18 @@
+# Raw data: ADNI and OASIS-3 are distributed under data use agreements that forbid
+# redistribution. Nothing under data/ is ever committed.
+data/
+
+# Derived subject-level data. These rows describe individual participants and are
+# regenerable from the raw downloads by running scripts/03 and scripts/06.
+derived/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+
+# run logs and local environments
+logs/
+*.log
+venv*/

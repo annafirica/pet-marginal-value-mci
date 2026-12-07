@@ -1,0 +1,7 @@
+c5cad777f0bb55234539c79dce397bc60646601752f7c1169d9f5c134f3eabb8  design/ANALYSIS_PLAN.md   written 2026-10-03, before any v3 model was fitted
+aded27fb9305755fd0a56d88d4db0ed96a3f04b6f3fe50a1110c1bdbf87bc049  config/analysis.yaml   written 2026-10-03, before any v3 model was fitted
+adedf2e45ad98251d4fb8911ded292ea08c28d371b5bad11749c1241a46a4f95  config/costs.yaml   written 2026-10-03, before any v3 model was fitted
+
+design/ANALYSIS_PLAN.as_written.md is the plan exactly as first written (its hash is the first line
+above). design/ANALYSIS_PLAN.md is the same text plus rows added to the section 8 deviations table.
+`diff design/ANALYSIS_PLAN.as_written.md design/ANALYSIS_PLAN.md` shows every change.

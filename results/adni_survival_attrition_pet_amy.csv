@@ -1,0 +1,5 @@
+step,subjects
+"earliest complete, not-yet-demented candidate per subject",856
+with >=1 diagnosis visit after t0,782
+events within 730 d,90
+also in the binary analysis set,599

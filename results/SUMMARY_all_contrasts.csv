@@ -1,0 +1,33 @@
+variant,n,events,contrast,AUC_smaller,AUC_larger,delta_AUC,CI_low,CI_high,CI_halfwidth,bootstrap_p,delong_p
+"Primary (window +/-365 d, origin-anchored)",530,78,PRIMARY  amyloid over MRI+cognition,0.8751,0.8857,0.0107,-0.0028,0.0249,0.0138,0.115,0.1325
+"Primary (window +/-365 d, origin-anchored)",530,78,CO-PRIMARY  FDG over MRI+cognition,0.8751,0.8856,0.0109,-0.0026,0.0258,0.0142,0.126,0.1373
+"Primary (window +/-365 d, origin-anchored)",530,78,SECONDARY  MRI over cognition,0.8797,0.8751,-0.0047,-0.0166,0.0066,0.0116,0.407,0.4189
+"Primary (window +/-365 d, origin-anchored)",530,78,SECONDARY  FDG on top of amyloid,0.8857,0.8935,0.008,-0.002,0.019,0.0105,0.143,0.1383
+"Primary (window +/-365 d, origin-anchored)",530,78,POST-HOC  amyloid over cognition-lite+MRI,0.8319,0.8553,0.0232,0.0064,0.0414,0.0175,0.005,0.0107
+"Primary (window +/-365 d, origin-anchored)",530,78,"PRIMARY, boosting  amyloid over MRI+cognition",0.8622,0.8746,0.012,-0.0095,0.037,0.0233,0.286,0.28
+"Primary (window +/-365 d, origin-anchored)",530,78,"SECONDARY  CSF+APOE over C (n=426, events=67)",0.8715,0.8863,0.0146,-0.0006,0.0313,0.016,0.059,0.0694
+"Primary (window +/-365 d, origin-anchored)",530,78,"PRIMARY, leave-one-site-out",0.8747,0.884,0.0094,-0.0036,0.0236,0.0136,0.157,
+S1  window +/-180 d,507,73,PRIMARY  amyloid over MRI+cognition,0.8693,0.8818,0.0125,0.0002,0.0263,0.0131,0.048,0.061
+S1  window +/-180 d,507,73,CO-PRIMARY  FDG over MRI+cognition,0.8693,0.8824,0.0132,-0.0003,0.0281,0.0142,0.061,0.0767
+S1  window +/-180 d,507,73,SECONDARY  MRI over cognition,0.8726,0.8693,-0.0034,-0.0146,0.0088,0.0117,0.556,0.5741
+S1  window +/-180 d,507,73,SECONDARY  FDG on top of amyloid,0.8818,0.8914,0.0095,-0.0029,0.0225,0.0127,0.151,0.1434
+S1  window +/-180 d,507,73,POST-HOC  amyloid over cognition-lite+MRI,0.8244,0.8504,0.0259,0.0085,0.0447,0.0181,0.008,0.0058
+S1  window +/-180 d,507,73,"SECONDARY  CSF+APOE over C (n=417, events=64)",0.8742,0.8869,0.0126,-0.0034,0.0309,0.0172,0.118,0.1376
+S4  two-visit event rule,507,55,PRIMARY  amyloid over MRI+cognition,0.8971,0.9064,0.0095,-0.0012,0.0207,0.0109,0.082,0.0937
+S4  two-visit event rule,507,55,CO-PRIMARY  FDG over MRI+cognition,0.8971,0.9061,0.0091,-0.0067,0.0262,0.0164,0.292,0.2864
+S4  two-visit event rule,507,55,SECONDARY  MRI over cognition,0.8938,0.8971,0.0033,-0.0084,0.0155,0.012,0.622,0.5997
+S4  two-visit event rule,507,55,SECONDARY  FDG on top of amyloid,0.9064,0.9098,0.0034,-0.0079,0.0155,0.0117,0.573,0.5712
+S4  two-visit event rule,507,55,POST-HOC  amyloid over cognition-lite+MRI,0.8358,0.8634,0.028,0.0047,0.0558,0.0256,0.02,0.0348
+S4  two-visit event rule,507,55,"SECONDARY  CSF+APOE over C (n=407, events=48)",0.8975,0.9022,0.0046,-0.0093,0.0196,0.0145,0.558,0.53
+S6  index-anchored clock,534,59,PRIMARY  amyloid over MRI+cognition,0.8778,0.8837,0.0063,-0.0052,0.0188,0.012,0.287,0.3111
+S6  index-anchored clock,534,59,CO-PRIMARY  FDG over MRI+cognition,0.8778,0.8804,0.0027,-0.0092,0.0143,0.0118,0.644,0.6639
+S6  index-anchored clock,534,59,SECONDARY  MRI over cognition,0.8747,0.8778,0.003,-0.0126,0.0194,0.016,0.709,0.7019
+S6  index-anchored clock,534,59,SECONDARY  FDG on top of amyloid,0.8837,0.8835,-0.0003,-0.0148,0.0107,0.0128,0.986,0.977
+S6  index-anchored clock,534,59,POST-HOC  amyloid over cognition-lite+MRI,0.8339,0.851,0.0173,-0.0003,0.0381,0.0192,0.059,0.0818
+S6  index-anchored clock,534,59,"SECONDARY  CSF+APOE over C (n=428, events=50)",0.8684,0.8842,0.0158,0.0019,0.0316,0.0149,0.025,0.0293
+OASIS-3 check (+/-365 d),67,12,ADNI cross-validated,,,0.0123,-0.0024,0.0272,0.0148,0.107,
+OASIS-3 check (+/-365 d),67,12,OASIS-3 frozen ADNI model,,,-0.0157,-0.0652,0.0258,0.0455,0.525,
+OASIS-3 check (+/-365 d),67,12,OASIS-3 refitted (diagnostic),,,-0.0184,-0.0625,0.0195,0.041,0.383,
+OASIS-3 check (+/-730 d),101,15,ADNI cross-validated,,,0.0123,-0.0024,0.0272,0.0148,0.107,
+OASIS-3 check (+/-730 d),101,15,OASIS-3 frozen ADNI model,,,-0.0255,-0.063,0.0047,0.0339,0.12,
+OASIS-3 check (+/-730 d),101,15,OASIS-3 refitted (diagnostic),,,0.0025,-0.0505,0.0485,0.0495,0.881,

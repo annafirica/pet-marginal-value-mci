@@ -1,0 +1,5 @@
+check,set,AUC,n
+leave-one-site-out,B  + MRI,0.8747447243022464,530
+"phase-held-out (train 1/GO/2, test 3/4)",B  + MRI,0.8700854700854701,132
+leave-one-site-out,C  + amyloid PET,0.8839630133877922,530
+"phase-held-out (train 1/GO/2, test 3/4)",C  + amyloid PET,0.872934472934473,132

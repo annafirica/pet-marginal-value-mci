@@ -1,0 +1,41 @@
+tracer,comparator,n,events,cost_scenario,cost_per_scan,strategy,breakeven_V,breakeven_lo,breakeven_hi,note
+amy,research,599,90,low,3045.59,S1 Universal PET,3648616.8200000147,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,low,3045.59,S2 Targeted PET,931950.5400000036,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,base,3286.56,S1 Universal PET,3937298.8800000157,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,base,3286.56,S2 Targeted PET,1005687.3600000038,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,high,3404.93,S1 Universal PET,4079106.140000016,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,high,3404.93,S2 Targeted PET,1041908.580000004,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,illustrative x1.5,4929.84,S1 Universal PET,5905948.320000024,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,illustrative x1.5,4929.84,S2 Targeted PET,1508531.0400000059,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,illustrative x2.0,6573.12,S1 Universal PET,7874597.760000031,,,not bounded: net-benefit interval includes zero
+amy,research,599,90,illustrative x2.0,6573.12,S2 Targeted PET,2011374.7200000077,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,low,3045.59,S1 Universal PET,486482.24266666593,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,low,3045.59,S2 Targeted PET,144038.49176470574,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,base,3286.56,S1 Universal PET,524973.1839999992,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,base,3286.56,S2 Targeted PET,155434.9552941175,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,high,3404.93,S1 Universal PET,543880.8186666658,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,high,3404.93,S2 Targeted PET,161033.15999999986,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,illustrative x1.5,4929.84,S1 Universal PET,787459.7759999988,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,illustrative x1.5,4929.84,S2 Targeted PET,233152.43294117626,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,illustrative x2.0,6573.12,S1 Universal PET,1049946.3679999984,,,not bounded: net-benefit interval includes zero
+amy,clinic,599,90,illustrative x2.0,6573.12,S2 Targeted PET,310869.910588235,,,not bounded: net-benefit interval includes zero
+fdg,research,762,131,low,1460.92,S1 Universal PET,127225.2617142859,66460.9576119403,742147.3600000014,
+fdg,research,762,131,low,1460.92,S2 Targeted PET,42909.30742857148,22654.14269411766,249476.43866666802,
+fdg,research,762,131,base,1460.92,S1 Universal PET,127225.2617142859,66460.9576119403,742147.3600000014,
+fdg,research,762,131,base,1460.92,S2 Targeted PET,42909.30742857148,22654.14269411766,249476.43866666802,
+fdg,research,762,131,high,1460.92,S1 Universal PET,127225.2617142859,66460.9576119403,742147.3600000014,
+fdg,research,762,131,high,1460.92,S2 Targeted PET,42909.30742857148,22654.14269411766,249476.43866666802,
+fdg,research,762,131,illustrative x1.5,2191.38,S1 Universal PET,190837.89257142885,99691.43641791046,1113221.0400000021,
+fdg,research,762,131,illustrative x1.5,2191.38,S2 Targeted PET,64363.96114285723,33981.21404117649,374214.65800000203,
+fdg,research,762,131,illustrative x2.0,2921.84,S1 Universal PET,254450.5234285718,132921.9152238806,1484294.7200000028,
+fdg,research,762,131,illustrative x2.0,2921.84,S2 Targeted PET,85818.61485714297,45308.28538823532,498952.87733333604,
+fdg,clinic,762,131,low,1460.92,S1 Universal PET,89057.68319999998,49476.490666666665,371917.0292727233,
+fdg,clinic,762,131,low,1460.92,S2 Targeted PET,47811.9272727273,25526.789718421074,264170.85899999604,
+fdg,clinic,762,131,base,1460.92,S1 Universal PET,89057.68319999998,49476.490666666665,371917.0292727233,
+fdg,clinic,762,131,base,1460.92,S2 Targeted PET,47811.9272727273,25526.789718421074,264170.85899999604,
+fdg,clinic,762,131,high,1460.92,S1 Universal PET,89057.68319999998,49476.490666666665,371917.0292727233,
+fdg,clinic,762,131,high,1460.92,S2 Targeted PET,47811.9272727273,25526.789718421074,264170.85899999604,
+fdg,clinic,762,131,illustrative x1.5,2191.38,S1 Universal PET,133586.52479999998,74214.73599999999,557875.543909085,
+fdg,clinic,762,131,illustrative x1.5,2191.38,S2 Targeted PET,71717.89090909096,38290.18457763161,396256.2884999941,
+fdg,clinic,762,131,illustrative x2.0,2921.84,S1 Universal PET,178115.36639999997,98952.98133333333,743834.0585454466,
+fdg,clinic,762,131,illustrative x2.0,2921.84,S2 Targeted PET,95623.8545454546,51053.57943684215,528341.7179999921,

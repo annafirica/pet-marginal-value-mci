@@ -1,0 +1,36 @@
+# v3 analysis settings. Fixed in design/ANALYSIS_PLAN.md before any v3 model was fitted.
+seed_repeats: 20            # outer CV repeats (seeds 0-19), as v1/v2
+folds: 5
+scoring: neg_log_loss       # inner tuning rule, as v2
+bootstrap_B: 2000
+
+samples: {amy: pet_amy, fdg: pet_fdg}
+pet_variable: {amy: CENTILOIDS, fdg: FDG_SUVR}
+
+comparators:
+  research:                 # = v2 rung L5 (and v1 set B)
+    [age, female, PTEDUCAT, ADAS13, FAQTOTAL, MMSCORE, LDELTOTAL, CDRSB,
+     hippo, entor, midtemp, inftemp, FS_3T, FS_V741]
+  clinic:                   # brief battery: one cognitive screen, one informant functional scale,
+                            # hippocampal volume (+ the two acquisition covariates used everywhere)
+    [age, female, PTEDUCAT, MMSCORE, FAQTOTAL, hippo, FS_3T, FS_V741]
+
+decision:
+  primary_threshold: 0.20
+  thresholds: [0.10, 0.20, 0.30, 0.40]
+  band_rule: [0.5, 2.0]     # intermediate risk = baseline risk in [t*0.5, t*2.0]
+  band_sensitivity:
+    narrow: [0.6667, 1.5]
+    wide:   [0.3333, 3.0]
+  value_grid_max: 1000000   # USD per net true positive, for the acceptability curve
+
+survival:
+  horizon_days: 730
+  repeats: 5
+  alpha_grid: [0.01, 0.1, 1, 10, 100]
+
+plasma:
+  variable: pT217_F         # Fujirebio Lumipulse plasma p-tau217, pg/mL
+  transform: log
+  window_days: 365
+  min_events_for_inference: 40
